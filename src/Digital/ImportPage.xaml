@@ -1,0 +1,29 @@
+<Page x:Class="Digital.ImportPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Импорт">
+    <StackPanel Margin="20">
+        <TextBlock Text="Импорт данных" FontSize="20" Margin="0,0,0,10"/>
+        
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="Выбрать файл Excel" HorizontalAlignment="Left" Padding="20,5" 
+                    Click="BtnSelectFile_Click" Margin="0,0,10,0"/>
+            <Button Content="Импортировать" HorizontalAlignment="Left" Padding="20,5" 
+                    Click="BtnImport_Click" Margin="0,0,10,0" Background="Green" Foreground="White"/>
+            <TextBlock x:Name="FileNameText" Text="Файл не выбран" VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <TextBlock Text="Импорт котлов:" FontWeight="Bold" Margin="0,10,0,5"/>
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="Выбрать файл котлов" HorizontalAlignment="Left" Padding="20,5" 
+                    Click="BtnSelectBoilers_Click" Margin="0,0,10,0"/>
+            <Button Content="Импортировать котлы" HorizontalAlignment="Left" Padding="20,5" 
+                    Click="BtnImportBoilers_Click" Margin="0,0,10,0" Background="DarkOrange" Foreground="White"/>
+            <TextBlock x:Name="BoilersFileNameText" Text="Файл не выбран" VerticalAlignment="Center"/>
+        </StackPanel>
+
+        <TextBlock Text="Результат импорта:" FontWeight="Bold" Margin="0,10,0,5"/>
+        <TextBox x:Name="LogText" Height="300" TextWrapping="Wrap" 
+                 IsReadOnly="True" VerticalScrollBarVisibility="Auto" Background="#1E1E1E" Foreground="White"/>
+    </StackPanel>
+</Page>

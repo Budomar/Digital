@@ -1,0 +1,10 @@
+<Page x:Class="Digital.HomePage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Главная">
+    <StackPanel Margin="20">
+        <TextBlock Text="Добро пожаловать в Digital Manager" FontSize="24" Margin="0,0,0,20"/>
+        <TextBlock Text="Статистика:" FontSize="18"/>
+        <TextBlock x:Name="StatsText" Text="Загрузка..." Margin="10"/>
+    </StackPanel>
+</Page>
